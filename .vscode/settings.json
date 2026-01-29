@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "*.feature": "gherkin"
+    },
+    "cucumber.features": [
+        "**/*.feature"
+    ],
+    "cucumber.glue": [],
+    "cSpell.enabled": false,
+    "cucumber.languageServer.enabled": false
+}
